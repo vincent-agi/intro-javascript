@@ -36,7 +36,7 @@ Le jeu fonctionne selon les principes suivants :
 
 Pour garder un code propre et structuré, votre projet sera divisé en trois fichiers distincts :
 .
-* `index.html` : La structure et l'interface visuelle de la page web. Le fichier est disponible ici : [./index.html].
+* `index.html` : La structure et l'interface visuelle de la page web. Le fichier est disponible ici : [index.html](./index.html).
 * `style.css` : Le design, les couleurs et la mise en page (style moderne / glassmorphisme). Le fichier est disponible ici : [style.css](./style.css).
 * `script.js` : Le cerveau du jeu (la logique, les conditions et les interactions). Le fichier **vide** est disponible ici : [script.js](./script.js) Mais vous pouvez utiliser [https://jsfiddle.net/](https://jsfiddle.net/) pour faire simple.
 
